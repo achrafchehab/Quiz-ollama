@@ -1,0 +1,6 @@
+uvicorn app:app --reload       ======> dans le terminal
+
+http://127.0.0.1:8000/docs 
+
+http://127.0.0.1:8000    =====> Get pour tester le fonctionnement de l'api
+
